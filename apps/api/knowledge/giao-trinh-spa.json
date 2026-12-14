@@ -1,0 +1,65 @@
+[
+  {
+    "_id": "skin-structure",
+    "title": "Các lớp và chức năng của da",
+    "section": "Bài 2, mục A–C, tr. 17–18",
+    "text": "Da gồm biểu bì, trung bì và hạ bì. Biểu bì là lớp ngoài cùng và góp phần tạo hàng rào bảo vệ. Trung bì chứa các cấu trúc như sợi collagen, mạch máu và tuyến da. Hạ bì có mô mỡ giúp đệm và cách nhiệt. Da góp phần bảo vệ cơ thể, điều hòa nhiệt và cảm nhận môi trường.",
+    "source": "GIÁO TRÌNH SPA"
+  },
+  {
+    "_id": "skin-types",
+    "title": "Đặc điểm các loại da thường gặp",
+    "section": "Bài 2, mục F, tr. 21",
+    "text": "Da thường có độ dầu và độ ẩm tương đối cân bằng. Da dầu dễ bóng do tiết nhiều bã nhờn. Da khô thường có cảm giác căng hoặc bề mặt thô. Da hỗn hợp có thể bóng vùng trán, mũi và cằm nhưng khô hơn ở má. Da nhạy cảm dễ phản ứng với sản phẩm hoặc môi trường. Các mô tả này dùng để giải thích đặc điểm chung.",
+    "source": "GIÁO TRÌNH SPA"
+  },
+  {
+    "_id": "makeup-removal",
+    "title": "Tẩy trang dùng để làm gì?",
+    "section": "Bài 3, mục A, tr. 22",
+    "text": "Sản phẩm tẩy trang giúp làm sạch lớp trang điểm, kem chống nắng và chất bẩn bám trên bề mặt. Có các dạng như nước, dầu hoặc sáp. Nên dùng theo hướng dẫn của sản phẩm và thao tác nhẹ nhàng.",
+    "source": "GIÁO TRÌNH SPA"
+  },
+  {
+    "_id": "cleanser",
+    "title": "Sữa rửa mặt và làm sạch",
+    "section": "Bài 3, mục B, tr. 22",
+    "text": "Sữa rửa mặt giúp loại bỏ bụi bẩn và lượng dầu thừa trên bề mặt. Kết cấu có thể là gel, bọt hoặc kem. Có thể chọn sản phẩm làm sạch dịu nhẹ dựa trên cảm giác của da sau khi rửa.",
+    "source": "GIÁO TRÌNH SPA"
+  },
+  {
+    "_id": "moisturizer",
+    "title": "Kem dưỡng và độ ẩm bề mặt da",
+    "section": "Bài 3, mục E, tr. 26",
+    "text": "Kem dưỡng giúp bổ sung hoặc duy trì độ ẩm bề mặt. Kết cấu gel, lotion hoặc kem có cảm giác sử dụng khác nhau. Có thể cân nhắc kết cấu nhẹ khi không thích cảm giác nhờn và kết cấu giàu ẩm hơn khi da có cảm giác khô.",
+    "source": "GIÁO TRÌNH SPA"
+  },
+  {
+    "_id": "sunscreen-label",
+    "title": "Ý nghĩa của SPF và bảo vệ UVA",
+    "section": "Bài 5, mục A–C, tr. 28–29",
+    "text": "SPF thể hiện mức bảo vệ trước tia UVB theo phép thử chuẩn. Khi đọc nhãn, có thể xem thêm thông tin bảo vệ UVA hoặc ký hiệu phổ rộng. Thực hiện theo hướng dẫn sử dụng trên nhãn.",
+    "source": "GIÁO TRÌNH SPA"
+  },
+  {
+    "_id": "sunscreen-types",
+    "title": "Nhóm màng lọc chống nắng",
+    "section": "Bài 5, mục D–E, tr. 29–30",
+    "text": "Kem chống nắng có thể dùng màng lọc vô cơ, màng lọc hữu cơ hoặc kết hợp cả hai. Kết cấu và cảm giác trên da thay đổi tùy công thức. Thông tin bảo vệ trên nhãn giúp so sánh sản phẩm.",
+    "source": "GIÁO TRÌNH SPA"
+  },
+  {
+    "_id": "collagen",
+    "title": "Collagen và elastin trong da",
+    "section": "Bài 10, mục A–B, tr. 43",
+    "text": "Collagen là protein góp phần nâng đỡ cấu trúc da. Elastin giúp da có tính đàn hồi. Cả hai là thành phần của mô liên kết trong trung bì.",
+    "source": "GIÁO TRÌNH SPA"
+  },
+  {
+    "_id": "hyaluronic",
+    "title": "Hyaluronic acid (HA) trong mỹ phẩm",
+    "section": "Bài 10–11, tr. 43–45",
+    "text": "Hyaluronic acid (HA) có khả năng giữ nước. Trong mỹ phẩm dưỡng ẩm, HA thường là một thành phần hút ẩm. Sản phẩm chứa HA có thể mang lại cảm giác ẩm và mềm hơn tùy công thức.",
+    "source": "GIÁO TRÌNH SPA"
+  }
+]

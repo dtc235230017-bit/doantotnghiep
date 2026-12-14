@@ -1,0 +1,8 @@
+{
+  "name": "@lananh/catalog",
+  "version": "1.0.0",
+  "private": true,
+  "exports": {
+    "./price-list.json": "./bang-gia-lan-anh.json"
+  }
+}

@@ -1,0 +1,51 @@
+.history-page { width: min(calc(100% - 1rem), 54rem); margin: 1.25rem auto 2rem; border: 1px solid #e1ded4; border-radius: 1rem; background: #f8f6ef; color: #24362b; }
+.history-content { padding: 1rem clamp(.65rem, 2vw, 1.2rem); }
+.history-page h1, .history-page h2 { font-family: inherit; margin: 0; }
+.history-page h1 { font-size: 1.45rem; color: #355542; }
+.history-intro { text-align: center; }
+.history-intro p { font-size: .85rem; margin: .42rem 0; color: #516057; }
+.history-lookup { width: min(100%, 25rem); margin: .65rem auto; background: #fff; border: 1px solid #e0e1de; border-radius: .8rem; padding: 1rem; text-align: center; }
+.history-symbol { color: #5e785f; font-size: 1.75rem; }
+.history-lookup h2, .history-dialog h2 { font-size: 1.05rem; }
+.history-lookup p, .history-lookup small, .history-hotline { font-size: .81rem; color: #526056; }
+.history-lookup small { display: block; margin-top: .85rem; }
+.history-hotline { text-align: center; margin: .5rem 0 0; }
+.history-lookup form, .history-dialog form { display: grid; gap: .65rem; text-align: left; }
+.history-primary { background: #566f58; color: #fff; }
+.history-secondary { border: 1px solid #dbe0da; background: #fff; color: #3d5a46; }
+.history-page button { padding: .55rem .75rem; font-size: .83rem; }
+.history-results-header, .history-appointment header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
+.history-results-header p { margin: .3rem 0 0; }
+.history-counts { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .45rem; margin: .95rem 0; text-align: center; }
+.history-counts div { display: grid; gap: .4rem; align-content: center; padding: .55rem .2rem; background: #fff; border: 1px solid #e3e1db; border-radius: .55rem; }
+.history-counts strong { font-size: 1.3rem; color: #355542; }
+.history-counts small { font-size: .73rem; }
+.history-filters { display: flex; flex-wrap: wrap; gap: .25rem; margin-bottom: .8rem; }
+.history-filters button { border-radius: 2rem; color: #405148; background: transparent; }
+.history-filters button[aria-pressed="true"] { color: #253628; background: #e6ebe1; }
+.history-appointment { display: grid; gap: .6rem; padding: .75rem; margin-bottom: .75rem; border-color: #e3e1db; border-radius: .75rem; }
+.history-appointment small, .history-results-header small { color: #59675d; overflow-wrap: anywhere; }
+.history-appointment-main { display: flex; gap: .65rem; align-items: center; }
+.history-appointment-main img { width: 5rem; height: 5rem; flex-shrink: 0; object-fit: cover; border-radius: .65rem; }
+.history-appointment h2 { font-size: 1rem; }
+.history-appointment p { font-size: .83rem; margin: .25rem 0; }
+.history-appointment footer { display: flex; flex-wrap: wrap; justify-content: end; align-items: center; gap: .4rem; padding: .55rem 0 0; border-top: 1px solid #eeeee8; }
+.history-badge { border-radius: 2rem; padding: .2rem .45rem; font-size: .73rem; background: #eef1ed; }
+.history-badge[data-status="confirmed"] { color: #174a73; background: #e1f0ff; }
+.history-badge[data-status="completed"] { color: #215938; background: #e1f1e4; }
+.history-badge[data-status="cancelled"] { color: #842e25; background: #ffebe8; }
+.history-badge[data-status="pending"] { color: #75531b; background: #fbefd5; }
+.history-dialog { width: min(calc(100% - 1.5rem), 39rem); max-height: 90dvh; overflow: auto; border: 1px solid #e1e4df; border-radius: .85rem; padding: clamp(.85rem, 3vw, 1.25rem); color: inherit; }
+.history-dialog::backdrop { background: #14291f80; }
+.history-dialog header { display: flex; justify-content: space-between; align-items: center; }
+.history-dialog .history-close { background: transparent; color: inherit; font-size: 1.25rem; }
+.history-dialog-summary { text-align: center; padding: 1rem .25rem; }
+.history-dialog-summary small { display: block; margin: .35rem 0; overflow-wrap: anywhere; }
+.history-dialog dl { margin: 0 0 .8rem; padding: .55rem 0; border-block: 1px solid #e1e4df; }
+.history-dialog dl div { display: flex; justify-content: space-between; gap: .5rem; padding: .35rem 0; font-size: .84rem; }
+.history-dialog dt { color: #526056; }
+.history-dialog dd { margin: 0; text-align: right; font-weight: 600; }
+.history-dialog .history-primary { width: 100%; }
+
+.history-scope { color: #526056; font-size: .82rem; }
+.history-badge[data-status="serving"] { color: #594385; background: #eee8fb; }

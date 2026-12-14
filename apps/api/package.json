@@ -1,0 +1,19 @@
+{
+  "name": "@lananh/api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=../../.env src/app.mjs",
+    "knowledge": "node --env-file-if-exists=../../.env src/knowledge.mjs --import",
+    "catalog": "node --env-file-if-exists=../../.env src/import-catalog.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@lananh/catalog": "1.0.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.0",
+    "google-auth-library": "^10.0.0",
+    "mongodb": "^6.19.0"
+  }
+}

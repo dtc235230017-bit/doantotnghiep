@@ -1,0 +1,302 @@
+[
+  {
+    "id": "goi-dau",
+    "label": "Gội đầu · Buổi lẻ",
+    "items": [
+      {
+        "_id": "goi-dau-1",
+        "name": "Gội đầu cặp",
+        "price": 70000,
+        "priceMax": 80000,
+        "duration": 30
+      },
+      {
+        "_id": "goi-dau-2",
+        "name": "Gội đầu thường",
+        "price": 60000,
+        "duration": 30
+      },
+      {
+        "_id": "goi-dau-3",
+        "name": "Gội đầu của khách",
+        "price": 50000,
+        "duration": 30
+      },
+      {
+        "_id": "goi-dau-4",
+        "name": "Gội đầu cổ vai gáy",
+        "price": 100000,
+        "duration": 45
+      },
+      {
+        "_id": "goi-dau-5",
+        "name": "Gội đầu dưỡng sinh",
+        "price": 200000,
+        "duration": 60
+      }
+    ]
+  },
+  {
+    "id": "combo-goi-dau",
+    "label": "Gội đầu · Combo",
+    "items": [
+      {
+        "_id": "combo-goi-dau-1",
+        "name": "10 buổi gội đầu thường",
+        "price": 600000,
+        "offer": "Tặng 1 buổi"
+      },
+      {
+        "_id": "combo-goi-dau-2",
+        "name": "10 buổi gội đầu cặp",
+        "price": 700000,
+        "priceMax": 800000,
+        "offer": "Tặng 1 buổi"
+      },
+      {
+        "_id": "combo-goi-dau-3",
+        "name": "10 buổi gội dưỡng sinh",
+        "price": 2000000,
+        "offer": "Tặng 1 dịch vụ chăm sóc da"
+      }
+    ]
+  },
+  {
+    "id": "cham-soc-da",
+    "label": "Chăm sóc da · Buổi lẻ",
+    "items": [
+      {
+        "_id": "cham-soc-da-1",
+        "name": "Chăm sóc da chuyên sâu",
+        "price": 250000,
+        "duration": 45
+      },
+      {
+        "_id": "cham-soc-da-2",
+        "name": "Chăm sóc da cấy trắng cao cấp",
+        "price": 400000,
+        "duration": 60
+      },
+      {
+        "_id": "cham-soc-da-3",
+        "name": "Chăm sóc da nano đẩy tinh chất",
+        "price": 450000,
+        "duration": 60
+      },
+      {
+        "_id": "cham-soc-da-4",
+        "name": "Chăm sóc phục hồi da",
+        "price": 400000,
+        "duration": 60
+      },
+      {
+        "_id": "cham-soc-da-5",
+        "name": "Detox da + căng bóng",
+        "price": 450000,
+        "duration": 60
+      },
+      {
+        "_id": "cham-soc-da-6",
+        "name": "Trẻ hóa toàn diện mặt",
+        "price": 500000,
+        "duration": 60
+      },
+      {
+        "_id": "cham-soc-da-7",
+        "name": "Chăm sóc da mụn chuyên sâu",
+        "price": 350000,
+        "duration": 60
+      },
+      {
+        "_id": "cham-soc-da-8",
+        "name": "Tái tạo da tinh thể đại dương",
+        "price": 1500000,
+        "duration": 60
+      }
+    ]
+  },
+  {
+    "id": "peel-da",
+    "label": "Peel da · Buổi lẻ",
+    "items": [
+      {
+        "_id": "peel-da-1",
+        "name": "Peel mụn",
+        "price": 500000,
+        "priceMax": 700000
+      },
+      {
+        "_id": "peel-da-2",
+        "name": "Peel trẻ hóa, căng bóng",
+        "price": 600000,
+        "priceMax": 800000
+      },
+      {
+        "_id": "peel-da-3",
+        "name": "Peel trắng da, mờ thâm, sắc tố",
+        "price": 800000,
+        "priceMax": 1000000
+      },
+      {
+        "_id": "peel-da-4",
+        "name": "Peel phục hồi",
+        "price": 500000,
+        "priceMax": 700000
+      },
+      {
+        "_id": "peel-da-5",
+        "name": "Peel tảo không bong",
+        "price": 600000,
+        "priceMax": 1000000
+      },
+      {
+        "_id": "peel-da-6",
+        "name": "Peel tảo bong",
+        "price": 1000000
+      }
+    ]
+  },
+  {
+    "id": "lieu-trinh-da",
+    "label": "Các gói liệu trình da",
+    "items": [
+      {
+        "_id": "lieu-trinh-da-1",
+        "name": "Chăm sóc da chuyên sâu",
+        "price": 2500000,
+        "offer": "10 buổi"
+      },
+      {
+        "_id": "lieu-trinh-da-2",
+        "name": "Chăm sóc da cấy trắng",
+        "price": 4000000,
+        "offer": "10 buổi"
+      },
+      {
+        "_id": "lieu-trinh-da-3",
+        "name": "Chăm sóc da nano đẩy tinh chất",
+        "price": 4000000,
+        "offer": "10 buổi"
+      },
+      {
+        "_id": "lieu-trinh-da-4",
+        "name": "Gói mix các buổi chăm sóc cao cấp",
+        "price": 6000000,
+        "offer": "10 buổi, tặng sản phẩm"
+      },
+      {
+        "_id": "lieu-trinh-da-5",
+        "name": "Trẻ hóa toàn diện mặt",
+        "price": 6000000,
+        "offer": "1 liệu trình"
+      },
+      {
+        "_id": "lieu-trinh-da-6",
+        "name": "Gói se khít lỗ chân lông",
+        "price": 8000000,
+        "offer": "1 liệu trình"
+      },
+      {
+        "_id": "lieu-trinh-da-7",
+        "name": "Gói trắng da",
+        "price": 7000000,
+        "offer": "1 liệu trình"
+      },
+      {
+        "_id": "lieu-trinh-da-8",
+        "name": "Gói phục hồi da",
+        "price": 5000000,
+        "offer": "1 liệu trình"
+      },
+      {
+        "_id": "lieu-trinh-da-9",
+        "name": "Điều trị nám",
+        "price": 10000000,
+        "priceMax": 15000000,
+        "offer": "1 liệu trình"
+      },
+      {
+        "_id": "lieu-trinh-da-10",
+        "name": "Phục hồi năng lượng căng bóng",
+        "price": 8000000,
+        "priceMax": 15000000
+      },
+      {
+        "_id": "lieu-trinh-da-11",
+        "name": "Điều trị tàn nhang",
+        "price": 8000000,
+        "priceMax": 12000000
+      },
+      {
+        "_id": "lieu-trinh-da-12",
+        "name": "Điều trị mụn",
+        "price": 6000000,
+        "tiers": [
+          6000000,
+          8000000,
+          10000000
+        ]
+      }
+    ]
+  },
+  {
+    "id": "triet-long",
+    "label": "Triệt lông",
+    "items": [
+      {
+        "_id": "triet-long-1",
+        "name": "Nách",
+        "price": 80000,
+        "packagePrice": 800000
+      },
+      {
+        "_id": "triet-long-2",
+        "name": "Mép",
+        "price": 60000,
+        "packagePrice": 600000
+      },
+      {
+        "_id": "triet-long-3",
+        "name": "Cả mặt",
+        "price": 150000,
+        "packagePrice": 1500000
+      },
+      {
+        "_id": "triet-long-4",
+        "name": "1/2 tay",
+        "price": 150000,
+        "packagePrice": 1500000
+      },
+      {
+        "_id": "triet-long-5",
+        "name": "Full tay",
+        "price": 250000,
+        "packagePrice": 2500000
+      },
+      {
+        "_id": "triet-long-6",
+        "name": "1/2 chân",
+        "price": 170000,
+        "packagePrice": 1700000
+      },
+      {
+        "_id": "triet-long-7",
+        "name": "Full chân",
+        "price": 270000,
+        "packagePrice": 2700000
+      },
+      {
+        "_id": "triet-long-8",
+        "name": "Bikini",
+        "price": 250000,
+        "packagePrice": 2500000
+      },
+      {
+        "_id": "triet-long-9",
+        "name": "Toàn thân",
+        "price": 1000000,
+        "packagePrice": 10000000
+      }
+    ]
+  }
+]

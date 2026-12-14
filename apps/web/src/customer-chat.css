@@ -1,0 +1,40 @@
+.spa-chat-widget { --chat-green: #45634b; --chat-dark: #34533d; --chat-cream: #f5eddc; --chat-border: #dedbd0; --chat-inset: max(.8rem, env(safe-area-inset-bottom)); color: #222; }
+.spa-chat-widget svg { width: 1.25rem; height: 1.25rem; display: block; flex: none; }
+.spa-chat-widget .spa-chat-launch { position: fixed; right: max(.85rem, env(safe-area-inset-right)); bottom: var(--chat-inset); z-index: 6; width: 62px; height: 62px; display: grid; place-items: center; padding: 0; border-radius: 50%; background: var(--chat-dark); color: var(--chat-cream); box-shadow: 0 4px 14px #263d3030; }
+.spa-chat-launch svg { width: 1.7rem; height: 1.7rem; }
+.spa-chat-status { display: inline-block; width: .5rem; height: .5rem; border-radius: 50%; background: #80d49c; flex: none; }
+.spa-chat-launch .spa-chat-status { position: absolute; top: 1px; right: 2px; width: .82rem; height: .82rem; border: 2px solid var(--chat-dark); }
+.spa-chat-panel[hidden] { display: none; }
+.spa-chat-panel { position: fixed; z-index: 6; right: max(.85rem, env(safe-area-inset-right)); bottom: calc(var(--chat-inset) + 72px); width: min(405px, calc(100% - 1.7rem)); height: min(610px, calc(100dvh - var(--chat-inset) - 84px)); display: flex; flex-direction: column; overflow: hidden; background: #faf8f2; border: 1px solid var(--chat-border); border-radius: 1.1rem; box-shadow: 0 10px 36px #223c292c; }
+.spa-chat-header { display: flex; align-items: center; gap: .55rem; padding: .65rem .7rem; background: var(--chat-dark); color: #fff; }
+.spa-chat-header > div { min-width: 0; flex: 1; }
+.spa-chat-header strong { font-family: Arial, sans-serif; font-weight: 700; font-synthesis: none; }
+.spa-chat-header small { display: flex; align-items: center; gap: .35rem; margin-top: .22rem; font-size: .72rem; }
+.spa-chat-avatar { display: grid; place-items: center; width: 2.45rem; height: 2.45rem; border-radius: 50%; background: var(--chat-cream); color: var(--chat-dark); flex: none; }
+.spa-chat-header button { background: transparent; color: #fff; padding: .4rem; }
+.spa-chat-header button:hover { background: #ffffff20; }
+.spa-chat-messages { flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; padding: .75rem; }
+.spa-chat-turn { display: flow-root; }
+.spa-chat-message { width: fit-content; max-width: 94%; margin: 0 auto .65rem 0; padding: .55rem .7rem; background: #fff; border: 1px solid var(--chat-border); border-radius: .85rem .85rem .85rem .25rem; overflow-wrap: anywhere; }
+.spa-chat-message p { margin: 0; font-size: .9rem; line-height: 1.5; white-space: pre-wrap; }
+.spa-chat-user { margin: .1rem 0 .45rem auto; color: #fff; background: var(--chat-green); border-color: var(--chat-green); border-radius: .85rem .85rem .25rem .85rem; }
+.spa-chat-message time { display: block; margin-top: .25rem; color: #585d55; font-size: .68rem; }
+.spa-chat-user time { text-align: right; color: #f5eddc; }
+.spa-chat-context { font-size: .8rem; }
+.spa-chat-booking { border: 1px solid var(--chat-border); border-radius: .75rem; background: #fff; padding: .6rem; }
+.spa-chat-booking .form-row { gap: .5rem; }
+.spa-chat-booking .booking { margin-top: .5rem; }
+.spa-chat-prompts { display: flex; gap: .4rem; overflow-x: auto; scrollbar-width: thin; padding: .58rem; border-top: 1px solid var(--chat-border); }
+.spa-chat-prompts button { flex: none; max-width: 9.25rem; padding: .4rem .6rem; border-radius: 2rem; border-color: #dcd3c3; background: #f1ebdd; color: var(--chat-dark); font-size: .77rem; }
+.spa-chat-input { display: flex; gap: .45rem; align-items: center; padding: .65rem; border-top: 1px solid var(--chat-border); }
+.spa-chat-input input { margin: 0; border-color: var(--chat-border); border-radius: 1rem; background: #fffcf5; }
+.spa-chat-input button, .spa-chat-reset button:not(.secondary) { background: var(--chat-green); color: #fff; }
+.spa-chat-input button { padding: .55rem; }
+.spa-chat-input button:disabled { opacity: .55; }
+.spa-chat-reset { padding: .65rem; border-top: 1px solid var(--chat-border); }
+.spa-chat-reset p { margin: 0 0 .45rem; font-size: .85rem; }
+.spa-chat-reset button { font-size: .8rem; margin-right: .3rem; padding: .4rem; }
+@media (max-width: 480px) {
+  .spa-chat-widget .spa-chat-launch { right: .65rem; }
+  .spa-chat-panel { right: .65rem; width: calc(100% - 1.3rem); }
+}
